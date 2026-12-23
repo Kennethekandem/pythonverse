@@ -41,7 +41,7 @@ def update_file():
                 if(name != "" and age != "" and city != ""):
                     writer.writerow([name, age, city])
 
-def filter(type, filter):
+def filter(type):
     rows = load_file()
     print(rows)
     for row in rows:
