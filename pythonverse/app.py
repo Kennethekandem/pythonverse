@@ -1,4 +1,5 @@
 import useful_tools
+import math_csv
 from Phone import Phone
 from Chef import Chef
 from JapaneseChef import JapaneseChef
@@ -119,27 +120,33 @@ from JapaneseChef import JapaneseChef
 #     print("invalid input")
 
 
-text = "my cat is from jamaica and the cat used wore a cap from jamaica all the time till my mum removed it. cat watching is cool"
+# text = "my cat is from jamaica and the cat used wore a cap from jamaica all the time till my mum removed it. cat watching is cool"
 
-text.lower()
-words = text.split()
+# text.lower()
+# words = text.split()
 
-counts = {}
+# counts = {}
 
-for word in words:
-    counts[word] = counts.get(word, 0) + 1
-print(counts)
+# for word in words:
+#     counts[word] = counts.get(word, 0) + 1
+# print(counts)
 
 
 print(useful_tools.roll_dice(int(input("add a number: "))))
 
-iphone = Phone("iPhone 16", "li-Ion battery x3", "6x4", "active", True)
-iphonex = Phone("iPhone X", "li-Ion battery x1", "4x4", "in-active", False)
-print(iphone.battery)
+print(" ------ retract a file and filter --------")
+print(math_csv.load_file())
+name = input("search name: ")
+filter = input(f"filter by {math_csv.rows}")
+t = math_csv.filter(name, filter)
+
+# iphone = Phone("iPhone 16", "li-Ion battery x3", "6x4", "active", True)
+# iphonex = Phone("iPhone X", "li-Ion battery x1", "4x4", "in-active", False)
+# print(iphone.battery)
 # print(iphone.check_status())
-print(f"checking status for {iphone.name}: {iphone.check_status()}")
-print(f"checking status for {iphonex.name}: {iphonex.check_status()}")
-chef = Chef()
-print(chef.make_special_dish())
-japaneseChef = JapaneseChef()
-print(japaneseChef.make_special_dish())
+# print(f"checking status for {iphone.name}: {iphone.check_status()}")
+# print(f"checking status for {iphonex.name}: {iphonex.check_status()}")
+# chef = Chef()
+# print(chef.make_special_dish())
+# japaneseChef = JapaneseChef()
+# print(japaneseChef.make_special_dish())
